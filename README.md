@@ -48,6 +48,7 @@ Whether you're a student preparing for exams, a job seeker readying for coding i
 | [2243-calculate-digit-sum-of-a-string](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/2409-count-days-spent-together) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -260,6 +261,7 @@ Whether you're a student preparing for exams, a job seeker readying for coding i
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -423,6 +425,7 @@ Whether you're a student preparing for exams, a job seeker readying for coding i
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Number Theory
 |  |
 | ------- |
