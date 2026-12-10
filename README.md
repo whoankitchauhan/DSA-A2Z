@@ -24,6 +24,7 @@ Whether you're a student preparing for exams, a job seeker readying for coding i
 | ------- |
 | [0016-3sum-closest](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0016-3sum-closest) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0969-pancake-sorting](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0969-pancake-sorting) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## String
 |  |
@@ -103,6 +104,7 @@ Whether you're a student preparing for exams, a job seeker readying for coding i
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0739-daily-temperatures](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0739-daily-temperatures) |
 | [0835-image-overlap](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0835-image-overlap) |
+| [0969-pancake-sorting](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0969-pancake-sorting) |
 | [1254-number-of-closed-islands](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/1352-product-of-the-last-k-numbers) |
@@ -293,6 +295,7 @@ Whether you're a student preparing for exams, a job seeker readying for coding i
 | ------- |
 | [0016-3sum-closest](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0016-3sum-closest) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0969-pancake-sorting](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0969-pancake-sorting) |
 | [1096-brace-expansion-ii](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/1096-brace-expansion-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -340,6 +343,7 @@ Whether you're a student preparing for exams, a job seeker readying for coding i
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0969-pancake-sorting](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0969-pancake-sorting) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/2333-minimum-sum-of-squared-difference) |
