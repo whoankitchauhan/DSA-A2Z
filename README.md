@@ -26,6 +26,7 @@ Whether you're a student preparing for exams, a job seeker readying for coding i
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0969-pancake-sorting](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0969-pancake-sorting) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3983-subsequence-after-one-replacement](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -54,6 +55,7 @@ Whether you're a student preparing for exams, a job seeker readying for coding i
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/3983-subsequence-after-one-replacement) |
 ## String Matching
 |  |
 | ------- |
