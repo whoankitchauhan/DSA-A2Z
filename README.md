@@ -30,6 +30,7 @@ Whether you're a student preparing for exams, a job seeker readying for coding i
 ## String
 |  |
 | ------- |
+| [0006-zigzag-conversion](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0006-zigzag-conversion) |
 | [0010-regular-expression-matching](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0010-regular-expression-matching) |
 | [0012-integer-to-roman](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0020-valid-parentheses) |
