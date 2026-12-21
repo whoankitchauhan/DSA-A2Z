@@ -1,0 +1,20 @@
+# Build artifacts
+*.exe
+*.out
+*.o
+*.obj
+*.pch
+*.ilk
+*.pdb
+
+# IDE and local environment
+.vscode/*
+!.vscode/settings.json
+.DS_Store
+Thumbs.db
+
+# Debug and temporary files
+build/
+dist/
+*.tmp
+*.log
