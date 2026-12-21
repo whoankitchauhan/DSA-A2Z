@@ -104,6 +104,7 @@ Whether you're a student preparing for exams, a job seeker readying for coding i
 | [0004-median-of-two-sorted-arrays](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0004-median-of-two-sorted-arrays) |
 | [0016-3sum-closest](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0016-3sum-closest) |
 | [0063-unique-paths-ii](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0063-unique-paths-ii) |
+| [0414-third-maximum-number](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0414-third-maximum-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0739-daily-temperatures](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0739-daily-temperatures) |
@@ -305,6 +306,7 @@ Whether you're a student preparing for exams, a job seeker readying for coding i
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0016-3sum-closest) |
+| [0414-third-maximum-number](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0414-third-maximum-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0969-pancake-sorting](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0969-pancake-sorting) |
 | [1096-brace-expansion-ii](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/1096-brace-expansion-ii) |
