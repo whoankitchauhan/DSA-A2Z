@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="290" viewBox="0 0 900 290">
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="progress" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#38bdf8"/>
+      <stop offset=".5" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="290" rx="22" fill="url(#panel)" stroke="#1e293b"/>
+  <text x="54" y="58" fill="#e2e8f0" font-family="Inter, Segoe UI" font-size="22" font-weight="700">INTERVIEW 50 // COMPLETION CORE</text>
+  <text x="846" y="58" text-anchor="end" fill="#f59e0b" font-family="JetBrains Mono, monospace" font-size="30" font-weight="700">50 / 50</text>
+  <rect x="54" y="82" width="792" height="18" rx="9" fill="#1e293b"/>
+  <rect x="54" y="82" width="792" height="18" rx="9" fill="url(#progress)" stroke="#38bdf8">
+    <animate attributeName="width" from="0" to="792" dur="2s" fill="freeze"/>
+  </rect>
+  <g font-family="JetBrains Mono, monospace" font-size="14">
+    <g transform="translate(54 140)">
+      <text y="0" fill="#94a3b8">ARRAYS</text><text x="0" y="26" fill="#f8fafc" font-size="22">16</text>
+    </g>
+    <g transform="translate(220 140)">
+      <text y="0" fill="#94a3b8">STRINGS</text><text x="0" y="26" fill="#f8fafc" font-size="22">8</text>
+    </g>
+    <g transform="translate(386 140)">
+      <text y="0" fill="#94a3b8">LINKED LIST</text><text x="0" y="26" fill="#f8fafc" font-size="22">6</text>
+    </g>
+    <g transform="translate(552 140)">
+      <text y="0" fill="#94a3b8">TREES / GRAPH</text><text x="0" y="26" fill="#f8fafc" font-size="22">8</text>
+    </g>
+    <g transform="translate(718 140)">
+      <text y="0" fill="#94a3b8">DYNAMIC</text><text x="0" y="26" fill="#f8fafc" font-size="22">3</text>
+    </g>
+  </g>
+  <g fill="#10b981">
+    <circle cx="64" cy="242" r="5"><animate attributeName="opacity" values=".2;1;.2" dur="1.4s" repeatCount="indefinite"/></circle>
+    <text x="82" y="248" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="13">ALL QUESTION MODULES INDEXED</text>
+  </g>
+</svg>

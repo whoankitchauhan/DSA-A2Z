@@ -1,208 +1,210 @@
 <div align="center">
 
-# DSA-A2Z
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dsa-neon-banner.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/dsa-neon-banner.svg">
+  <img alt="DSA-A2Z futuristic repository banner" src="assets/dsa-neon-banner.svg" width="100%">
+</picture>
 
-### A complete, practical C++ journey through Data Structures and Algorithms
+<br>
 
-[![Language: C++](https://img.shields.io/badge/Language-C%2B%2B17-blue.svg)](https://isocpp.org/)
-[![Problems](https://img.shields.io/badge/C%2B%2B%20Solutions-396-brightgreen.svg)](#repository-map)
-[![Interview Set](https://img.shields.io/badge/Interview%20Set-50-gold.svg)](INTERVIEW_50_GUIDE.md)
-[![License](https://img.shields.io/badge/License-Educational-lightgrey.svg)](#license)
+[![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
+[![Solutions](https://img.shields.io/badge/Solutions-396-7C3AED?style=for-the-badge&logo=thealgorithms&logoColor=white)](https://github.com/whoankitchauhan/DSA-A2Z)
+[![Commits](https://img.shields.io/badge/Commits-776-F59E0B?style=for-the-badge&logo=git&logoColor=white)](https://github.com/whoankitchauhan/DSA-A2Z/commits/main)
+[![Interview](https://img.shields.io/badge/Interview_50-100%25-10B981?style=for-the-badge&logo=leetcode&logoColor=white)](INTERVIEW_50_GUIDE.md)
 
-**Learn the fundamentals. Master patterns. Solve problems. Interview with confidence.**
+**<sub>PUBLIC REPOSITORY TELEMETRY • UPDATED AUTOMATICALLY</sub>**
 
 </div>
 
 ---
 
-## About This Repository
+## `>_ SYSTEM STATUS`
 
-**DSA-A2Z** is a structured C++ problem-solving repository designed for:
+<table>
+  <tr>
+    <td align="center"><strong>396</strong><br><sub>C++ SOLUTIONS</sub></td>
+    <td align="center"><strong>776</strong><br><sub>COMMITS</sub></td>
+    <td align="center"><strong>50</strong><br><sub>INTERVIEW SET</sub></td>
+    <td align="center"><strong>23</strong><br><sub>DATA DOMAINS</sub></td>
+  </tr>
+</table>
 
-- beginners learning C++ and programming fundamentals
-- students following the Striver/Take U Forward DSA curriculum
-- developers revising patterns before coding interviews
-- anyone who wants every solution organized by topic instead of scattered by platform
+> [!TIP]
+> **Repository pulse:** telemetry refreshes automatically with repository pushes. Every solution, domain, and commit badge is generated from live project files.
 
-The repository combines:
+<details>
+<summary><strong>📡 View live domain distribution</strong></summary>
 
-- foundation lessons
-- topic-by-topic implementations
-- multiple approaches where they genuinely improve understanding
-- focused interview questions with complexity summaries
-- original LeetCode practice solutions
-- extra mixed problems
+| Domain | C++ files | Relative volume |
+|---|---:|---|
+| `C++ Basics` |  15 | `██░░░░░░░░░░░░░░░░░░` |
+| `Patterns` |   1 | `█░░░░░░░░░░░░░░░░░░░` |
+| `STL` |  16 | `██░░░░░░░░░░░░░░░░░░` |
+| `Math` |  18 | `███░░░░░░░░░░░░░░░░░` |
+| `Recursion` |  17 | `██░░░░░░░░░░░░░░░░░░` |
+| `Hashing` |  17 | `██░░░░░░░░░░░░░░░░░░` |
+| `Sorting` |  10 | `█░░░░░░░░░░░░░░░░░░░` |
+| `Arrays` | 139 | `████████████████████` |
+| `Binary Search` |  42 | `██████░░░░░░░░░░░░░░` |
+| `Linked Lists` |  17 | `██░░░░░░░░░░░░░░░░░░` |
+| `Strings` |  23 | `███░░░░░░░░░░░░░░░░░` |
+| `Matrix` |   5 | `█░░░░░░░░░░░░░░░░░░░` |
+| `Stack / Queue` |  18 | `███░░░░░░░░░░░░░░░░░` |
+| `Binary Trees` |   6 | `█░░░░░░░░░░░░░░░░░░░` |
+| `Graphs` |  11 | `██░░░░░░░░░░░░░░░░░░` |
+| `Dynamic Programming` |  16 | `██░░░░░░░░░░░░░░░░░░` |
+| `Backtracking` |   7 | `█░░░░░░░░░░░░░░░░░░░` |
+| `Heaps` |   2 | `█░░░░░░░░░░░░░░░░░░░` |
+| `Greedy` |   5 | `█░░░░░░░░░░░░░░░░░░░` |
+| `Bit Manipulation` |   3 | `█░░░░░░░░░░░░░░░░░░░` |
+| `Geometry` |   1 | `█░░░░░░░░░░░░░░░░░░░` |
+| `Intervals` |   2 | `█░░░░░░░░░░░░░░░░░░░` |
+| `Advanced Math` |   5 | `█░░░░░░░░░░░░░░░░░░░` |
 
-> Source-first repository: generated `.exe`, object, and IDE files are excluded. Clone, compile, learn, and improve.
-
----
-
-## Start Here
-
-| Goal | Recommended path |
-|---|---|
-| New to C++ | [01_BASIC](01_BASIC/) -> [02_PATTERNS](02_PATTERNS/) -> [03_STL](03_STL/) |
-| Learn core DSA | [08_ARRAY](08_ARRAY/) -> [09_BINARY_SEARCH](09_BINARY_SEARCH/) -> [10_LINKED_LIST](10_LINKED_LIST/) |
-| Prepare for interviews | [Interview 50 Guide](INTERVIEW_50_GUIDE.md) |
-| Practice trees and graphs | [14_BINARY_TREE](14_BINARY_TREE/) -> [14_GRAPH](14_GRAPH/) |
-| Practice dynamic programming | [16_DYNAMIC_PROGRAMMING](16_DYNAMIC_PROGRAMMING/) |
-| Explore extra problems | [15_EXTRA_PRACTICE](15_EXTRA_PRACTICE/) |
-
----
-
-## Repository Map
-
-| Section | Focus |
-|---:|---|
-| [01_BASIC](01_BASIC/) | C++ syntax, control flow, functions, arrays, strings, loops, complexity |
-| [02_PATTERNS](02_PATTERNS/) | Pattern printing and nested-loop reasoning |
-| [03_STL](03_STL/) | Containers and STL operations |
-| [04_MATHS](04_MATHS/) | Number theory and mathematical algorithms |
-| [05_RECURSION](05_RECURSION/) | Recursion, backtracking foundations, base and state design |
-| [06_HASHING](06_HASHING/) | Frequency arrays, maps, unordered maps |
-| [07_SORTING](07_SORTING/) | Bubble, selection, insertion, merge, quick, heap, and shell sort |
-| [08_ARRAY](08_ARRAY/) | Arrays, matrices, prefix sums, subarrays, intervals, inversion concepts |
-| [09_BINARY_SEARCH](09_BINARY_SEARCH/) | Search in sorted space, bounds, partitions, and answer search |
-| [10_LINKED_LIST](10_LINKED_LIST/) | Singly and doubly linked lists and pointer techniques |
-| [11_STRINGS](11_STRINGS/) | String construction, frequency, sliding window, palindromes, compression |
-| [12_MATRIX](12_MATRIX/) | Matrix transformation and traversal |
-| [13_STACK_QUEUE](13_STACK_QUEUE/) | Stack, queue, monotonic stack, and queue-based stack |
-| [14_BINARY_TREE](14_BINARY_TREE/) | Traversal, depth, subtree, and tree burning |
-| [14_GRAPH](14_GRAPH/) | Graph and grid traversal |
-| [15_EXTRA_PRACTICE](15_EXTRA_PRACTICE/) | Mixed practice and platform problem combinations |
-| [16_DYNAMIC_PROGRAMMING](16_DYNAMIC_PROGRAMMING/) | Memoization and bottom-up dynamic programming |
-| [17_BACKTRACKING](17_BACKTRACKING/) | Combinations, permutations, generation, and constraint search |
-| [18_HEAP_PRIORITY_QUEUE](18_HEAP_PRIORITY_QUEUE/) | Priority queues, heaps, scheduling, and top-K problems |
-| [19_GREEDY](19_GREEDY/) | Greedy choices, intervals, and minimum-cost decisions |
-| [20_BIT_MANIPULATION](20_BIT_MANIPULATION/) | Binary representations, masks, parity, and bitwise tricks |
-| [21_DATABASE](21_DATABASE/) | SQL joins, grouping, and relational queries |
-| [22_GEOMETRY](22_GEOMETRY/) | Coordinates, rectangles, intersections, and geometry |
-| [23_INTERVALS](23_INTERVALS/) | Overlap, coverage, ranges, and interval sweeps |
-| [24_DESIGN](24_DESIGN/) | Custom data structures and operation guarantees |
-| [25_ADVANCED_MATH](25_ADVANCED_MATH/) | Number theory, modular arithmetic, and mathematical games |
-| Platform folders | Individually named LeetCode solutions and READMEs |
+</details>
 
 ---
 
-## The 50 Interview Questions
+## `>_ CURATED LEARNING PATH`
 
-The complete question set is collected in [INTERVIEW_50_GUIDE.md](INTERVIEW_50_GUIDE.md), with each question stored in the matching topic:
+```mermaid
+flowchart LR
+    A[C++ Foundations] --> B[STL + Hashing]
+    B --> C[Arrays + Binary Search]
+    C --> D[Sorting + Recursion]
+    D --> E[Linked Lists]
+    E --> F[Strings + Stack]
+    F --> G[Trees + Graphs]
+    G --> H[Dynamic Programming]
+    H --> I[Interview + Systematic Revision]
 
-| Topic | Questions |
-|---|---|
-| [Arrays](08_ARRAY/) | Two Sum, missing number, duplicates, majority, rotation, Kadane, and more |
-| [Strings](11_STRINGS/) | Palindrome, anagrams, frequency, longest unique substring, reversal |
-| [Linked Lists](10_LINKED_LIST/) | Intersection, cycle, middle, kth from end, merge, reverse |
-| [Stack and Queue](13_STACK_QUEUE/) | Valid parentheses, stack via queues, next greater, minimum stack |
-| [Binary Trees](14_BINARY_TREE/) | Subtree, burn time, traversals, maximum depth |
-| [Graphs](14_GRAPH/) | Islands, BFS, DFS |
-| [Dynamic Programming](16_DYNAMIC_PROGRAMMING/) | Word break, LCS, climbing stairs |
-| [Math and Recursion](04_MATHS/) / [05_RECURSION](05_RECURSION/) | Prime, reverse integer, Fibonacci, factorial |
-| [Sorting](07_SORTING/) | Insertion sort |
-| [Binary Search](09_BINARY_SEARCH/) | Binary search implementation |
-| [Matrix](12_MATRIX/) | Matrix transpose |
-
-Every interview folder contains:
-
-- problem definition
-- brute, better, and optimal approaches where logically applicable
-- concise TC/SC summary
-- runnable C++ source
-- interview guidance
-
----
-
-## Learning Roadmap
-
-```text
-C++ Foundations
-  |
-  +--> STL and Complexity
-  |
-  +--> Arrays and Hashing
-  |
-  +--> Sorting and Binary Search
-  |
-  +--> Recursion and Linked Lists
-  |
-  +--> Strings, Stack, and Queue
-  |
-  +--> Trees and Graphs
-  |
-  +--> Dynamic Programming
-  |
-  +--> Interview 50 and Mixed Practice
+    style A fill:#0f172a,stroke:#38bdf8,color:#fff
+    style I fill:#0f172a,stroke:#f59e0b,color:#fff
 ```
 
-For a detailed progression and completion checklist, see [ROADMAP.md](ROADMAP.md).
+| Stage | Destination | Mission |
+|---|---|---|
+| `01` | [C++ Foundations](01_BASIC/) | Syntax, types, functions, control flow |
+| `02` | [Patterns](02_PATTERNS/) → [STL](03_STL/) | Loop reasoning and standard containers |
+| `03` | [Math](04_MATHS/) → [Recursion](05_RECURSION/) | Number logic and recursive state |
+| `04` | [Hashing](06_HASHING/) → [Sorting](07_SORTING/) | Frequency, ordering, tradeoffs |
+| `05` | [Arrays](08_ARRAY/) → [Binary Search](09_BINARY_SEARCH/) | Indexed and logarithmic problem solving |
+| `06` | [Linked Lists](10_LINKED_LIST/) → [Strings](11_STRINGS/) | Pointer and character patterns |
+| `07` | [Matrix](12_MATRIX/) → [Stack / Queue](13_STACK_QUEUE/) | Grid and ordered structures |
+| `08` | [Trees](14_BINARY_TREE/) → [Graphs](14_GRAPH/) | Traversal, components, and state |
+| `09` | [Dynamic Programming](16_DYNAMIC_PROGRAMMING/) | State, transition, and optimization |
+| `10` | [Interview 50](INTERVIEW_50_GUIDE.md) | Complete high-impact revision set |
 
 ---
 
-## Compile and Run
+## `>_ REPOSITORY ARCHITECTURE`
 
-Use C++17 or newer:
+<table>
+  <tr>
+    <td><a href="01_BASIC/"><b>01 · Basics</b></a><br><sub>Language foundation</sub></td>
+    <td><a href="02_PATTERNS/"><b>02 · Patterns</b></a><br><sub>Loop visualization</sub></td>
+    <td><a href="03_STL/"><b>03 · STL</b></a><br><sub>Production containers</sub></td>
+  </tr>
+  <tr>
+    <td><a href="04_MATHS/"><b>04 · Math</b></a><br><sub>Number logic</sub></td>
+    <td><a href="05_RECURSION/"><b>05 · Recursion</b></a><br><sub>State and base cases</sub></td>
+    <td><a href="06_HASHING/"><b>06 · Hashing</b></a><br><sub>Lookup and frequencies</sub></td>
+  </tr>
+  <tr>
+    <td><a href="07_SORTING/"><b>07 · Sorting</b></a><br><sub>Ordering algorithms</sub></td>
+    <td><a href="08_ARRAY/"><b>08 · Arrays</b></a><br><sub>Subarrays and pointers</sub></td>
+    <td><a href="09_BINARY_SEARCH/"><b>09 · Binary Search</b></a><br><sub>Sorted and answer space</sub></td>
+  </tr>
+  <tr>
+    <td><a href="10_LINKED_LIST/"><b>10 · Linked Lists</b></a><br><sub>Pointers and cycles</sub></td>
+    <td><a href="11_STRINGS/"><b>11 · Strings</b></a><br><sub>Windows and frequencies</sub></td>
+    <td><a href="12_MATRIX/"><b>12 · Matrix</b></a><br><sub>Rows, columns, grids</sub></td>
+  </tr>
+  <tr>
+    <td><a href="13_STACK_QUEUE/"><b>13 · Stack / Queue</b></a><br><sub>LIFO and FIFO</sub></td>
+    <td><a href="14_BINARY_TREE/"><b>14 · Binary Trees</b></a><br><sub>Recursive traversal</sub></td>
+    <td><a href="14_GRAPH/"><b>14 · Graphs</b></a><br><sub>BFS and DFS</sub></td>
+  </tr>
+  <tr>
+    <td><a href="16_DYNAMIC_PROGRAMMING/"><b>16 · Dynamic Programming</b></a><br><sub>States and transitions</sub></td>
+    <td><a href="17_BACKTRACKING/"><b>17 · Backtracking</b></a><br><sub>Explore and undo</sub></td>
+    <td><a href="18_HEAP_PRIORITY_QUEUE/"><b>18 · Heaps</b></a><br><sub>Priority and top-K</sub></td>
+  </tr>
+  <tr>
+    <td><a href="19_GREEDY/"><b>19 · Greedy</b></a><br><sub>Local to global</sub></td>
+    <td><a href="20_BIT_MANIPULATION/"><b>20 · Bit Tricks</b></a><br><sub>Masks and parity</sub></td>
+    <td><a href="21_DATABASE/"><b>21 · Database</b></a><br><sub>SQL and relations</sub></td>
+  </tr>
+  <tr>
+    <td><a href="22_GEOMETRY/"><b>22 · Geometry</b></a><br><sub>Coordinates and ranges</sub></td>
+    <td><a href="23_INTERVALS/"><b>23 · Intervals</b></a><br><sub>Sweep and overlap</sub></td>
+    <td><a href="25_ADVANCED_MATH/"><b>25 · Advanced Math</b></a><br><sub>Number theory and games</sub></td>
+  </tr>
+</table>
+
+---
+
+## `>_ INTERVIEW COMMAND CENTER`
+
+The [50-Question Interview Guide](INTERVIEW_50_GUIDE.md) is organized across the exact domain folders, not a disconnected practice directory.
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/interview-progress.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/interview-progress.svg">
+  <img alt="50 question interview progress" src="assets/interview-progress.svg" width="70%">
+</picture>
+
+</div>
+
+---
+
+## `>_ SYSTEM PLAYBOOK`
+
+### Compile
 
 ```bash
 g++ -std=c++17 -Wall -Wextra -pedantic path/to/solution.cpp -o solution
 ./solution
 ```
 
-PowerShell:
+### PowerShell
 
 ```powershell
 g++ -std=c++17 -Wall -Wextra -pedantic path\to\solution.cpp -o solution.exe
 .\solution.exe
 ```
 
-Example:
+### Repository Health
 
 ```bash
-g++ -std=c++17 -Wall -Wextra 08_ARRAY/01_two_sum/solution.cpp -o solution
-./solution
+python scripts/update_readme.py
+git diff --stat
+git status --short
 ```
 
 ---
 
-## File Naming
+## `>_ QUALITY CONTRACT`
 
-Problem files use readable, descriptive names:
+- source-first repository with no committed executables
+- C++17-compatible examples
+- consistent, predictable topic folders
+- interview folders include definitions, approaches, and complexity
+- no platform-folder duplication
+- GitHub Pages-ready Markdown navigation
+- automated telemetry and domain summaries
 
-```text
-01_topic_name.cpp
-02_topic_name.cpp
-02_topic_name_alternative.cpp
-```
-
-Platform folders use the original problem number or title for easy lookup. Interview folders use:
-
-```text
-50_number_descriptive_name/README.md
-50_number_descriptive_name/solution.cpp
-```
+Read [ROADMAP.md](ROADMAP.md) for the mastery progression or [CONTRIBUTING.md](CONTRIBUTING.md) for repository standards.
 
 ---
 
-## Repository Quality
+<div align="center">
 
-- generated executables are not committed
-- source files use C++17-compatible syntax
-- category folders use consistent snake-case names
-- topic READMEs explain progression and navigation
-- interview solutions include complexity information
-- old GitHub and LeetHub history is preserved
+### `BUILD. DEBUG. OPTIMIZE. REPEAT.`
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) before adding or reorganizing solutions.
+<sub>Maintained by <a href="https://github.com/whoankitchauhan"><strong>Ankit Chauhan</strong></a></sub>
 
----
-
-## Author
-
-**Ankit Chauhan**
-
-- GitHub: [whoankitchauhan](https://github.com/whoankitchauhan)
-- LinkedIn: [whoankitchauhan](https://www.linkedin.com/in/whoankitchauhan/)
-- Email: [whoankitchauhan@gmail.com](mailto:whoankitchauhan@gmail.com)
-
-## License
-
-This repository is intended for personal learning, interview preparation, and educational use.
+</div>
