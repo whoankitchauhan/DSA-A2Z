@@ -71,6 +71,15 @@ The repository combines:
 | [14_GRAPH](14_GRAPH/) | Graph and grid traversal |
 | [15_EXTRA_PRACTICE](15_EXTRA_PRACTICE/) | Mixed practice and platform problem combinations |
 | [16_DYNAMIC_PROGRAMMING](16_DYNAMIC_PROGRAMMING/) | Memoization and bottom-up dynamic programming |
+| [17_BACKTRACKING](17_BACKTRACKING/) | Combinations, permutations, generation, and constraint search |
+| [18_HEAP_PRIORITY_QUEUE](18_HEAP_PRIORITY_QUEUE/) | Priority queues, heaps, scheduling, and top-K problems |
+| [19_GREEDY](19_GREEDY/) | Greedy choices, intervals, and minimum-cost decisions |
+| [20_BIT_MANIPULATION](20_BIT_MANIPULATION/) | Binary representations, masks, parity, and bitwise tricks |
+| [21_DATABASE](21_DATABASE/) | SQL joins, grouping, and relational queries |
+| [22_GEOMETRY](22_GEOMETRY/) | Coordinates, rectangles, intersections, and geometry |
+| [23_INTERVALS](23_INTERVALS/) | Overlap, coverage, ranges, and interval sweeps |
+| [24_DESIGN](24_DESIGN/) | Custom data structures and operation guarantees |
+| [25_ADVANCED_MATH](25_ADVANCED_MATH/) | Number theory, modular arithmetic, and mathematical games |
 | Platform folders | Individually named LeetCode solutions and READMEs |
 
 ---
