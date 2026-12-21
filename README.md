@@ -10,7 +10,7 @@
 
 [![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
 [![Solutions](https://img.shields.io/badge/Solutions-396-7C3AED?style=for-the-badge&logo=thealgorithms&logoColor=white)](https://github.com/whoankitchauhan/DSA-A2Z)
-[![Commits](https://img.shields.io/badge/Commits-776-F59E0B?style=for-the-badge&logo=git&logoColor=white)](https://github.com/whoankitchauhan/DSA-A2Z/commits/main)
+[![Commits](https://img.shields.io/github/commit-activity/t/whoankitchauhan/DSA-A2Z?style=for-the-badge&logo=git&logoColor=F59E0B&label=Commits)](https://github.com/whoankitchauhan/DSA-A2Z/commits/main)
 [![Interview](https://img.shields.io/badge/Interview_50-100%25-10B981?style=for-the-badge&logo=leetcode&logoColor=white)](INTERVIEW_50_GUIDE.md)
 
 **<sub>PUBLIC REPOSITORY TELEMETRY • UPDATED AUTOMATICALLY</sub>**
@@ -24,7 +24,7 @@
 <table>
   <tr>
     <td align="center"><strong>396</strong><br><sub>C++ SOLUTIONS</sub></td>
-    <td align="center"><strong>776</strong><br><sub>COMMITS</sub></td>
+    <td align="center"><strong>LIVE</strong><br><sub>GIT HISTORY</sub></td>
     <td align="center"><strong>50</strong><br><sub>INTERVIEW SET</sub></td>
     <td align="center"><strong>23</strong><br><sub>DATA DOMAINS</sub></td>
   </tr>

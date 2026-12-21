@@ -41,7 +41,6 @@ cpp_files = [
     p for p in ROOT.rglob("*.cpp")
     if ".git" not in p.parts
 ]
-commits = int(git("rev-list", "--count", "HEAD"))
 interview_dirs = []
 for directory in ROOT.iterdir():
     if directory.is_dir():
@@ -63,7 +62,6 @@ platform_count = len([
 
 stats = {
     "cpp_solutions": len(cpp_files),
-    "commits": commits,
     "interview_questions": 50,
     "platform_solutions": platform_count,
     "domains": domain_counts,
@@ -100,7 +98,7 @@ readme = f"""<div align="center">
 
 [![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
 [![Solutions](https://img.shields.io/badge/Solutions-{len(cpp_files)}-7C3AED?style=for-the-badge&logo=thealgorithms&logoColor=white)](https://github.com/whoankitchauhan/DSA-A2Z)
-[![Commits](https://img.shields.io/badge/Commits-{commits}-F59E0B?style=for-the-badge&logo=git&logoColor=white)](https://github.com/whoankitchauhan/DSA-A2Z/commits/main)
+[![Commits](https://img.shields.io/github/commit-activity/t/whoankitchauhan/DSA-A2Z?style=for-the-badge&logo=git&logoColor=F59E0B&label=Commits)](https://github.com/whoankitchauhan/DSA-A2Z/commits/main)
 [![Interview](https://img.shields.io/badge/Interview_50-{interview_percent}%25-10B981?style=for-the-badge&logo=leetcode&logoColor=white)](INTERVIEW_50_GUIDE.md)
 
 **<sub>PUBLIC REPOSITORY TELEMETRY • UPDATED AUTOMATICALLY</sub>**
@@ -114,7 +112,7 @@ readme = f"""<div align="center">
 <table>
   <tr>
     <td align="center"><strong>{len(cpp_files)}</strong><br><sub>C++ SOLUTIONS</sub></td>
-    <td align="center"><strong>{commits}</strong><br><sub>COMMITS</sub></td>
+    <td align="center"><strong>LIVE</strong><br><sub>GIT HISTORY</sub></td>
     <td align="center"><strong>50</strong><br><sub>INTERVIEW SET</sub></td>
     <td align="center"><strong>{len([d for d in domain_counts if domain_counts[d] > 0])}</strong><br><sub>DATA DOMAINS</sub></td>
   </tr>
