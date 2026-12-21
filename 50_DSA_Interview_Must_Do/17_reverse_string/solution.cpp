@@ -1,0 +1,8 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+void reverseString(string&s){int l=0,r=(int)s.size()-1;while(l<r)swap(s[l++],s[r--]);}
+int main() {
+    string s="hello";reverseString(s);cout<<s<<"\n";
+    return 0;
+}
