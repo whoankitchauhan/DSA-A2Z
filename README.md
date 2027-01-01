@@ -208,3 +208,15 @@ Read [ROADMAP.md](ROADMAP.md) for the mastery progression or [CONTRIBUTING.md](C
 <sub>Maintained by <a href="https://github.com/whoankitchauhan"><strong>Ankit Chauhan</strong></a></sub>
 
 </div>
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/whoankitchauhan/DSA-A2Z/tree/master/0278-first-bad-version) |
+<!---LeetCode Topics End-->
